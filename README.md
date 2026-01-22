@@ -27,3 +27,10 @@ I'm a student at the University of Notre Dame studying Economics and Spanish.
 
 ## Interests
 - [Add a few of your interests or hobbies]
+
+## Languages and Tools
+- [Add a few of your interests or hobbies]
+
+- To link images for different tools,
+- 1. Copy another README's code and insert a folder link to your own folder with a png file
+  2. To make folder, add slashes and an empty text.txt file
