@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+# Hi, I'm [Your Name]! 👋
+
+I'm a student at the University of Notre Dame studying Economics and Spanish.
+
+## About Me
+- 🎓 Currently taking Introduction to Data Science
+- 🌱 Learning Python, pandas, and data visualization
+- 📫 How to reach me: gford2@nd.edu
+
+## Interests
+- [Add a few of your interests or hobbies]
