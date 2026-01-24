@@ -44,7 +44,15 @@ I'm a senior at the University of Notre Dame studying Economics and Spanish. Thi
 [<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="www.linkedin.com/in/gabrielle-ford-b82998291" />][linkedin]
 [Email](mailto:gford2@nd.edu)
 
+[<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[Email]
 
+
+<br />
+
+---
+[Email](mailto:gford2@nd.edu)
+[linkedin]: https://www.linkedin.com/in/gabrielle-ford-b82998291
 
 - To link images for different tools,
 - 1. Copy another README's code and insert a folder link to your own folder with a png file
