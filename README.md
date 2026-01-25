@@ -17,17 +17,21 @@ Here are some ideas to get you started:
 
 I'm a senior at the University of Notre Dame studying Economics and Spanish. This fall, I will joining Ford Motor Company as a Financial Analyst.
 
-## About Me
+### About Me
 - 🎓 I am currently taking an Introduction to Data Science and an R Visualization Course.
 - 🌱 I am learning more about Python, pandas, data visualization, and R Studio.
 - 🥅 Goal for 2026: I want to implement API keys into geospatial work in R. 
 - ⚡ Fun fact: I love trying new recipes and J.K. Rowling's Harry Potter Series!
 
+
+
 ### Interests
 - I am interested in using data to visualize human migration trends. 
 - Experimenting with API keys to work with A.I. models
 
-## Languages and Tools
+<br />
+
+### Languages and Tools
 <p align="left">
   <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" />
   <img src="icons/RStudio.png" alt="RStudio" height="40" />
@@ -35,8 +39,14 @@ I'm a senior at the University of Notre Dame studying Economics and Spanish. Thi
     <img src="icons/Stata.png" alt="Stata" height="40" />
 </p>
 
-## 📚 Latest Projects
 
+### 📚 Latest Projects
+
+<!-- BLOG-POST-LIST:START -->
+- [Data Science Portfolio](https://github.com/ellef845/Ford-Data-Science-Portfolio)
+<!-- BLOG-POST-LIST:END -->
+
+<br />
 
 ### Connect with me:
 
