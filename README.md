@@ -15,21 +15,22 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm a senior at the University of Notre Dame studying Economics and Spanish. This fall, I will joining Ford Motor Company as a Financial Analyst.
+
 
 ### About Me
-- 🎓 I am currently taking an Introduction to Data Science and an R Visualization Course.
-- 🌱 I am learning more about Python, pandas, data visualization, and R Studio.
-- 🥅 Goal for 2026: I want to implement API keys into geospatial work in R. 
+- 🎓 I am a senior at the University of Notre Dame studying Economics and Spanish who intends to work as a financial analyst at Ford Motor Company in fall of 2026.
+- 💡 I am currently taking an Introduction to Data Science and a R Visualization Course, learning more about Python, pandas, data visualization, and R Studio.
+- 🥅 Goal for 2026: I want to complete five geospatial projects in R. 
 - ⚡ Fun fact: I love trying new recipes and J.K. Rowling's Harry Potter Series!
 
 
 
-### Interests
-- I am interested in using data to visualize human migration trends. 
-- Experimenting with API keys to work with A.I. models
+### Coding Interests
+- Using applications to visualize human migration trends
+- Developing A.I. powered applications through API integration
+- Analyzing consumer purchasing trends via geospatial models
 
-<br />
+
 
 ### Languages and Tools
 <p align="left">
@@ -46,7 +47,6 @@ I'm a senior at the University of Notre Dame studying Economics and Spanish. Thi
 - [Data Science Portfolio](https://github.com/ellef845/Ford-Data-Science-Portfolio)
 <!-- BLOG-POST-LIST:END -->
 
-<br />
 
 ### Connect with me:
 
@@ -55,7 +55,3 @@ I'm a senior at the University of Notre Dame studying Economics and Spanish. Thi
 ---
 
 [linkedin]: https://www.linkedin.com/in/gabrielle-ford-b82998291
-
-- To link images for different tools,
-- 1. Copy another README's code and insert a folder link to your own folder with a png file
-  2. To make folder, add slashes and an empty text.txt file
