@@ -22,6 +22,7 @@
   <img src="icons/RStudio.png" alt="RStudio" height="40" />
   <img src="icons/microsoft_office_icon.png" alt="Microsoft Office" height="40" />
     <img src="icons/Stata.png" alt="Stata" height="40" />
+  <img src="icons/power_bi_icon.png" alt="Power Bi" height="40" />
 </p>
 
 
