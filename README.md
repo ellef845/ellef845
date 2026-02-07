@@ -4,7 +4,7 @@
 ### About Me
 - 🎓 I am a senior at the University of Notre Dame studying Economics and Spanish who intends to work as a financial analyst at Ford Motor Company in fall of 2026.
 - 💡 I am currently taking an Introduction to Data Science and a R Visualization Course, learning more about Python, pandas, data visualization, and R Studio.
-- 🥅 Goals for end of the semesters: I want to complete two geospatial projects in R and work on a project with LLMs. 
+- 🥅 Semester End Goals: I want to complete two geospatial projects in R and work on a project with LLMs. 
 - ⚡ Fun fact: I love trying new recipes and J.K. Rowling's Harry Potter Series!
 
 
